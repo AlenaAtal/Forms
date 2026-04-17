@@ -1,0 +1,54 @@
+body {
+    background-color: #d7ebf9;
+    font-family: Arial, sans-serif;
+    color: #222;
+    padding: 15px;
+}
+
+h1 {
+    font-size: 40px;
+    color: #1f2d3d;
+}
+
+h2 {
+    color: #2d4aa8;
+}
+
+input,
+select,
+textarea,
+button {
+    margin-top: 5px;
+    font-size: 16px;
+    padding: 4px;
+}
+
+input[type="reset"],
+button {
+    cursor: pointer;
+}
+
+p {
+    font-size: 18px;
+}
+
+.password-box {
+    position: relative;
+    display: inline-block;
+}
+
+.password-box input {
+    padding-right: 35px;
+}
+
+.eye {
+    position: absolute;
+    right: 8px;
+    top: 6px;
+    cursor: pointer;
+    font-size: 18px;
+}
+
+.info {
+    width: 300px;
+}

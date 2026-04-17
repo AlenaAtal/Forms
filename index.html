@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Анкета відвідувача</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h1>Анкета відвідувача</h1>
+
+    <form>
+        <label for="fname">Ім’я:</label>
+        <input type="text" id="fname" placeholder="Введіть ім’я">
+        <br><br>
+
+        <label for="lname">Прізвище:</label>
+        <input type="text" id="lname" placeholder="Введіть прізвище">
+        <br><br>
+
+        <label for="pass">Пароль:</label>
+    <div class="password-box">
+        <input type="password" id="pass" placeholder="Введіть пароль">
+        <span class="eye" onclick="togglePassword()">👁</span>
+    </div>
+        <br><br>
+
+        <label for="age">Ваш вік:</label>
+        <input type="number" id="age" min="0" max="120" oninput="checkAge()">
+        <p id="ageError"></p>
+        <br><br>
+
+        <label for="birth">Дата народження:</label>
+        <input type="date" id="birth" max="2026-04-17">
+        <br><br>
+
+        <label for="readonly">Інформація:</label>
+        <input type="text" id="readonly" value="Це поле доступне лише для читання" readonly class="info">
+        <br><br>
+
+        <label for="disable">Неактивне поле:</label>
+        <input type="text" id="disable" placeholder="Тут нічого не вводиться" disabled>
+        <br><br><br>
+
+        <p>Оберіть улюблену пору року (лише один варіант)</p>
+        <input type="radio" name="season" id="spring">
+        <label for="spring">Весна</label>
+
+        <input type="radio" name="season" id="summer">
+        <label for="summer">Літо</label>
+
+        <input type="radio" name="season" id="autumn">
+        <label for="autumn">Осінь</label>
+
+        <input type="radio" name="season" id="winter">
+        <label for="winter">Зима</label>
+
+        <br><br>
+
+        <p>Що вам подобається у вільний час? (можна декілька варіантів)</p>
+        <input type="checkbox" id="music">
+        <label for="music">Слухати музику</label>
+
+        <input type="checkbox" id="movies">
+        <label for="movies">Дивитися фільми</label>
+
+        <input type="checkbox" id="games">
+        <label for="games">Грати в ігри</label>
+
+        <input type="checkbox" id="walks">
+        <label for="walks">Гуляти</label>
+
+        <br><br>
+
+        <input type="reset" value="Очистити">
+        <input type="file">
+
+        <br><br>
+
+        <label for="about">Коротко напишіть про свої захоплення:</label>
+        <br>
+        <textarea id="about" rows="5" cols="40" placeholder="Напишіть декілька речень..."></textarea>
+
+        <br><br>
+
+        <label for="drink">Оберіть улюблений напій:</label>
+        <select id="drink">
+            <option>--Оберіть варіант--</option>
+            <option>Чай</option>
+            <option>Кава</option>
+            <option>Сік</option>
+            <option>Вода</option>
+        </select>
+
+        <br><br>
+
+        <p>Список солодощів за категоріями:</p>
+        <label for="sweet">Оберіть солодощі:</label>
+        <select id="sweet">
+            <optgroup label="Шоколадні">
+                <option>Шоколад</option>
+                <option>Брауні</option>
+            </optgroup>
+            <optgroup label="Борошняні">
+                <option>Печиво</option>
+                <option>Кекс</option>
+            </optgroup>
+            <optgroup label="Холодні десерти">
+                <option>Морозиво</option>
+                <option>Пудинг</option>
+            </optgroup>
+        </select>
+
+        <br><br>
+
+        <input type="submit" value="Готово">
+    </form>
+
+    <h2>Обчислення факторіалу</h2>
+
+    <label for="num">Введіть число:</label>
+    <input type="number" id="num" min="0">
+    <button type="button" onclick="factorial()">Обчислити</button>
+
+    <p id="result">Результат:</p>
+
+    <script src="script.js"></script>
+</body>
+</html>
